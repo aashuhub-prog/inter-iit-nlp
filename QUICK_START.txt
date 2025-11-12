@@ -1,0 +1,42 @@
+═══════════════════════════════════════════════════════════════
+  QUICK START - Get Working Prototype in 5 Steps
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Install Dependencies
+──────────────────────────────
+  pip install -r requirements.txt
+
+STEP 2: Create Dataset
+──────────────────────────────
+  python create_dataset.py
+
+STEP 3: Extract Features
+──────────────────────────────
+  python feature_extraction.py
+
+STEP 4: Build Causal Graphs
+──────────────────────────────
+  python causal_graph.py
+
+STEP 5: Launch Demo
+──────────────────────────────
+  python demo.py
+  Then open http://localhost:7860 in your browser
+
+═══════════════════════════════════════════════════════════════
+
+OR USE THE AUTOMATED SCRIPT:
+──────────────────────────────
+  python run_all.py    (runs steps 2-4)
+  python demo.py       (then launch demo)
+
+═══════════════════════════════════════════════════════════════
+
+TEST IT WORKS:
+──────────────────────────────
+  python test_pipeline.py
+
+═══════════════════════════════════════════════════════════════
+
+For detailed instructions, see GETTING_STARTED.md
+
